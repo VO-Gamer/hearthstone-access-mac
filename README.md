@@ -6,11 +6,9 @@ All credit for the mod itself goes to the Hearthstone Access team. This Mac vers
 
 ## Download
 
-**[Download the latest version](https://github.com/VO-Gamer/hearthstone-access-mac/releases/latest)**. On that page, under Assets:
+**[Download the latest version](https://github.com/VO-Gamer/hearthstone-access-mac/releases/latest)**. On that page, under Assets, choose **Hearthstone-Access-for-Mac.zip**: the mod and its installer app.
 
-- **Hearthstone-Access-for-Mac.zip**: the mod and its installer app. This is the one you need.
-- **Hearthstone-Access-Tracker.zip** (optional add-on): the deck tracker, the game summary, Battlegrounds opponents' last boards and deck sharing in the friends list.
-- **Hearthstone-Access-Faster-Animations.zip** (optional add-on): faster animations, or slow motion if you like.
+The deck tracker and faster animations from the earlier Mac builds aren't in this version yet. They'll come back as optional add-ons once they've been tested.
 
 ## What you need
 
@@ -27,14 +25,12 @@ All credit for the mod itself goes to the Hearthstone Access team. This Mac vers
 
 macOS may show a "Background Items Added" notification for Hearthstone Access Helper. That's expected: the helper puts the mod back each time Battle.net checks the game files when you press Play, and gets it ready again when Hearthstone updates.
 
-To install an add-on, open its app after installing Hearthstone Access, with Hearthstone closed, and choose Install.
-
 The read me inside the download covers the keys, speech settings, changing what the mod says, and removing it.
 
 ## Updates
 
 - **When Hearthstone updates**, nothing to do: the background helper gets the mod ready for the new version on its own.
-- **When there's a new version of Hearthstone Access**, the background helper says so once when you press Play. In the game, open the mod options (F3) and choose "Check for a newer version of Hearthstone Access": it downloads the update, restarts Hearthstone and installs it, with your add-ons, in one go. The Hearthstone Access app also offers it the next time you open it. A copy of the app is kept in the Accessibility folder inside the Hearthstone folder in Applications.
+- **When there's a new version of Hearthstone Access**, the background helper says so once when you press Play. In the game, open the mod options (F3) and choose "Check for a newer version of Hearthstone Access": it downloads the update, restarts Hearthstone and installs it in one go. The Hearthstone Access app also offers it the next time you open it. A copy of the app is kept in the Accessibility folder inside the Hearthstone folder in Applications.
 
 Checking for a new version is a plain request to GitHub's list of releases; nothing about you or your games is sent. To turn it off, put a file named `no-update-check` in `/Applications/Hearthstone/Accessibility`.
 
