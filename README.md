@@ -2,11 +2,11 @@
 
 An unofficial Mac version of Hearthstone Access, the screen reader mod for Hearthstone. It reads the whole game through VoiceOver (or the Mac's system voice): matches, Battlegrounds, Arena, adventures, Mercenaries, the collection, the shop and the rest of the menus.
 
-All credit for the mod itself goes to the Hearthstone Access team. This Mac version isn't made, checked or supported by that team or by Blizzard Entertainment, so please don't send them bug reports about it: use this project's [Issues page](https://github.com/Cluboftheblindgamers/hearthstone-access-mac/issues) instead. It was made with the help of an AI assistant. The source isn't published for now.
+All credit for the mod itself goes to the Hearthstone Access team. This Mac version isn't made, checked or supported by that team or by Blizzard Entertainment, so please don't send them bug reports about it: use this project's [Issues page](https://github.com/VO-Gamer/hearthstone-access-mac/issues) instead. It was made with the help of an AI assistant. The source isn't published for now.
 
 ## Download
 
-**[Download the latest version](https://github.com/Cluboftheblindgamers/hearthstone-access-mac/releases/latest)**. On that page, under Assets:
+**[Download the latest version](https://github.com/VO-Gamer/hearthstone-access-mac/releases/latest)**. On that page, under Assets:
 
 - **Hearthstone-Access-for-Mac.zip**: the mod and its installer app. This is the one you need.
 - **Hearthstone-Access-Tracker.zip** (optional add-on): the deck tracker, the game summary, Battlegrounds opponents' last boards and deck sharing in the friends list.
@@ -40,7 +40,7 @@ Checking for a new version is a plain request to GitHub's list of releases; noth
 
 ## Reporting a problem
 
-Open an issue on the [Issues page](https://github.com/Cluboftheblindgamers/hearthstone-access-mac/issues). Say what you were doing and what the mod said or didn't say. These logs help (check them for anything private before attaching them):
+Open an issue on the [Issues page](https://github.com/VO-Gamer/hearthstone-access-mac/issues). Say what you were doing and what the mod said or didn't say. These logs help (check them for anything private before attaching them):
 
 - What the mod did: `/Applications/Hearthstone/Accessibility/HearthstoneAccess/HearthstoneAccess.log`
 - What the app did: `Hearthstone Access.log` in the Logs folder of your home folder's Library
