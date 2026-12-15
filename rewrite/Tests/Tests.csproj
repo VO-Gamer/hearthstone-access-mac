@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Checks the portable core and the narrator with plain snapshots and a speech recorder (no game, no Unity). -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <RootNamespace>HearthstoneAccess.Tests</RootNamespace>
+    <!-- The snapshot's fields are filled by the mod's code, which isn't compiled here: "never assigned" (CS0649) only -->
+    <NoWarn>$(NoWarn);CS0649</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Core/**/*.cs" Link="Core/%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="../Mod/Game/Snapshot.cs;../Mod/Game/Describe.cs;../Mod/Game/Narrator.cs;../Mod/Game/PopupWords.cs" Link="Game/%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

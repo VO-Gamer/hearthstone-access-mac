@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Adds the rewrite's small bootstrap to a CLEAN game assembly, and inspects/verifies game assemblies.
+       Published self-contained so the player doesn't need a .NET SDK. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>hsa-patcher</AssemblyName>
+    <RootNamespace>HearthstoneAccess.Patcher</RootNamespace>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Mono.Cecil" Version="0.11.6" />
+    <PackageReference Include="Microsoft.ILVerification" Version="8.0.0" />
+  </ItemGroup>
+</Project>

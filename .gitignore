@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+*.dll
+*.log
+.DS_Store
+/rewrite/dist/
+/rewrite/issue-logs/
+# A decompiled copy of the game, for the developer tools: game code never goes in git
+/clean/
+/Decompiled/
