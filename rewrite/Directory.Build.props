@@ -1,0 +1,16 @@
+<Project>
+  <!-- Where the game's own libraries are. The mod is built against the CLEAN game assembly (never an HSA build),
+       so it can't accidentally depend on code the old mod added. Override on the command line if needed:
+       dotnet build -p:HearthstoneDir=/path/to/Hearthstone -->
+  <PropertyGroup>
+    <HearthstoneDir Condition="'$(HearthstoneDir)' == ''">/Applications/Hearthstone</HearthstoneDir>
+    <GameManaged>$(HearthstoneDir)/Hearthstone.app/Contents/Resources/Data/Managed</GameManaged>
+    <CleanGameAssembly Condition="'$(CleanGameAssembly)' == ''">$(HearthstoneDir)/Accessibility/backup/Assembly-CSharp.original.dll</CleanGameAssembly>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Deterministic>true</Deterministic>
+    <!-- Public builds: never write this Mac's folders (and so the user's name) into the DLLs' debug info -->
+    <PathMap>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)'))=/hsa/</PathMap>
+  </PropertyGroup>
+</Project>

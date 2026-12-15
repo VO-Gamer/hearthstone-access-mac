@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The rewritten mod: loaded at startup by the small bootstrap the patcher adds to the game assembly. -->
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>HearthstoneAccess</AssemblyName>
+    <RootNamespace>HearthstoneAccess</RootNamespace>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS0649;CS0414;MSB3277</NoWarn>
+    <Version>0.1.0</Version>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Core/**/*.cs" Link="Core/%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- The game names build 54's code reads by reflection: build.sh checks them against the game, and the self-test
+         (F2, and the log at startup) checks them against the game that's running -->
+    <EmbeddedResource Include="classic-names.txt" LogicalName="HearthstoneAccess.classic-names.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp"><HintPath>$(CleanGameAssembly)</HintPath><Private>false</Private></Reference>
+    <Reference Include="$(GameManaged)/Assembly-CSharp-firstpass.dll;$(GameManaged)/UnityEngine.dll;$(GameManaged)/UnityEngine.CoreModule.dll;$(GameManaged)/UnityEngine.InputLegacyModule.dll;$(GameManaged)/UnityEngine.IMGUIModule.dll;$(GameManaged)/UnityEngine.TextRenderingModule.dll;$(GameManaged)/UnityEngine.UI.dll;$(GameManaged)/UnityEngine.UIModule.dll;$(GameManaged)/UnityEngine.AudioModule.dll;$(GameManaged)/UnityEngine.AnimationModule.dll;$(GameManaged)/UnityEngine.PhysicsModule.dll" Private="false" />
+    <Reference Include="$(GameManaged)/Blizzard.*.dll;$(GameManaged)/blizzard.*.dll;$(GameManaged)/Google.Protobuf.dll;$(GameManaged)/PlayMaker.dll;$(GameManaged)/UniTask.dll;$(GameManaged)/Unity.TextMeshPro.dll" Private="false" />
+  </ItemGroup>
+</Project>
