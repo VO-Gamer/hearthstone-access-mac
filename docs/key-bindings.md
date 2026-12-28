@@ -2,7 +2,7 @@
 
 Use this guide for Hearthstone Maccess 37.2.3 on Mac and Windows. Press **F1** in the game to hear the keys for the screen you're on.
 
-See [what changed in 37.2.3](#new-in-this-build) or [what Hearthstone Maccess adds to Hearthstone Access](features.md).
+See [installation instructions](installation.md), [what changed in 37.2.3](#new-in-this-build) or [what Hearthstone Maccess adds to Hearthstone Access](features.md).
 
 ## About the keys
 
